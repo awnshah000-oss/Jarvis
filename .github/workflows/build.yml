@@ -12,3 +12,4 @@ jobs:
       - run: unzip -o jarvis.zip -d src && cd src && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with: { name: JARVIS-apk, path: src/app/build/outputs/apk/debug/app-debug.apk }
+https://github.com/awnshah000-oss/Jarvis/edit/main/.github/workflows/build.yml
